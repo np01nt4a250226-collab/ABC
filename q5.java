@@ -1,0 +1,24 @@
+
+/**
+ * Write a description of class q5 here.
+ *
+ * @author (your name)
+ * @version (a version number or a date)
+ */
+public class q5
+{
+   public static void main(String[]args)
+   {
+        //row
+        for (int i=5; i>=1; i--)
+        {
+            //columns
+            for(int j=1; j<=i; j++)
+            
+            {
+               System.out.print(i); 
+            }
+            System.out.println();
+        }
+   }
+}

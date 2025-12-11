@@ -1,0 +1,23 @@
+
+/**
+ * Write a description of class q4 here.
+ *
+ * @author (your name)
+ * @version (a version number or a date)
+ */
+public class q4
+{
+    public static void main(String[]args)
+    {
+         //row
+        for (int i=1; i<=4; i++)
+        {
+            //columns
+            for(int j=1; j<=i; j++)
+            {
+               System.out.print("1"); 
+            }
+            System.out.println();
+        }
+    }
+}
